@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>About - ShopZone</title>
+  <link rel="stylesheet" href="about.css">
+</head>
+<body>
+  <header class="site-header dark">
+    <div class="container">
+      <a href="index.html" class="logo"><img src="assets/logo.svg" alt="ShopZone logo"></a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html" class="active">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container about-main">
+    <section class="about-hero">
+      <h1>About ShopZone</h1>
+      <p>We build helpful shopping experiences with great prices and fast delivery.</p>
+    </section>
+
+    <section class="about-content">
+      <div class="card mission">
+        <h2>Our Mission</h2>
+        <p>To make everyday shopping delightful, affordable, and effortless for everyone.</p>
+      </div>
+
+      <div class="card values">
+        <h2>Our Values</h2>
+        <ul>
+          <li>Customer-first: we listen and act.</li>
+          <li>Quality: carefully selected products.</li>
+          <li>Transparency: fair prices and clear policies.</li>
+        </ul>
+      </div>
+
+      <div class="card story">
+        <h2>Our Story</h2>
+        <p>Started by a small team who loves convenient shopping, ShopZone grew to serve thousands of happy customers. We focus on thoughtful curation and great service.</p>
+      </div>
+    </section>
+
+   
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> ShopZone. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

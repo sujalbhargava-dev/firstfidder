@@ -1,0 +1,63 @@
+/* about.css - styles to match ShopZone header and layout */
+:root{
+  --container:1100px;
+  --accent:#ff6b4a; /* logo color */
+  --dark:#2b2b2b;
+  --muted:#9aa0a6;
+  --card-bg:#fff;
+  --bg:#f4f6f8;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Segoe UI, Roboto, Arial, sans-serif;
+  background:var(--bg);
+  color:#222;
+}
+.container{max-width:var(--container);margin:0 auto;padding:0 16px}
+
+/* header (dark) */
+.site-header.dark{background:var(--dark);color:#fff;border-bottom:1px solid rgba(255,255,255,0.04)}
+.site-header .container{display:flex;align-items:center;justify-content:space-between;padding:14px 16px}
+.logo{display:flex;align-items:center;text-decoration:none}
+.logo img{height:36px}
+.main-nav a{margin-left:18px;color:#fff;text-decoration:none;opacity:0.95}
+.main-nav a.active{position:relative;font-weight:600}
+.main-nav a.active::after{content:"";position:absolute;left:50%;transform:translateX(-50%);bottom:-10px;width:6px;height:6px;border-radius:50%;background:#ff4b4b}
+
+/* hero */
+.about-hero{padding:36px 0 6px}
+.about-hero h1{margin:0;font-size:34px;color:var(--dark)}
+.about-hero p{margin:8px 0 0;color:var(--muted);font-size:16px}
+
+/* content cards */
+.about-content{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:20px 0}
+.card{background:var(--card-bg);padding:18px;border-radius:10px;box-shadow:0 8px 18px rgba(20,30,50,0.06)}
+.card h2{margin-top:0}
+.card ul{margin:8px 0 0;padding-left:18px;color:var(--muted)}
+
+/* team */
+.team{padding:22px 0}
+.team h2{margin:0 0 14px}
+.team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.member{background:var(--card-bg);padding:14px;border-radius:10px;text-align:center;box-shadow:0 8px 18px rgba(20,30,50,0.06)}
+.member img{width:100%;height:180px;object-fit:cover;border-radius:8px}
+.member h3{margin:10px 0 4px}
+.role{color:var(--muted);font-size:14px;margin:0}
+
+/* footer */
+.site-footer{padding:18px 0;background:transparent;color:var(--muted);border-top:1px solid rgba(0,0,0,0.04)}
+.site-footer p{margin:0;text-align:center}
+
+/* responsive */
+@media (max-width:980px){
+  .about-content{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:640px){
+  .about-hero h1{font-size:24px}
+  .about-content{grid-template-columns:1fr}
+  .site-header .container{padding:12px}
+  .member img{height:160px}
+  .main-nav a{margin-left:12px;font-size:14px}
+}

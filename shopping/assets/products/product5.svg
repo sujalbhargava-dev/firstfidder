@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600" role="img" aria-label="Portable Speaker">
+  <rect width="800" height="600" fill="#f4fbf4"/>
+  <g fill="#1b3a1b" font-family="Poppins, Arial, sans-serif">
+    <rect x="40" y="60" width="720" height="420" rx="16" fill="#fff" stroke="#e6e6e6"/>
+    <text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" font-size="36" fill="#2a9d3a">Portable Speaker</text>
+  </g>
+</svg>

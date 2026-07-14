@@ -1,0 +1,35 @@
+/* products.css - page-specific styles to match site theme */
+
+/* Hero for products page */
+.page-hero{
+  background: #f7f7f7;
+  padding: 48px 0;
+  text-align: center;
+}
+.page-hero .container{max-width:1200px;margin:0 auto;padding:0 16px}
+.page-hero h1{font-size:32px;margin:0 0 8px}
+.page-hero p{color:#666;margin:0}
+
+/* Make active nav item match the header accent */
+header nav ul li a.active{
+  color: #ff6f61;
+}
+
+.logo img{height:36px}
+
+/* Slight spacing tweak for header cart on smaller screens */
+.cart-icon{font-weight:600}
+
+/* Re-use the grid from main stylesheet but add small tweaks */
+.product-grid{gap:1.5rem}
+.product-card img{height:220px;object-fit:cover;border-radius:6px}
+.product-card h3{margin:10px 0}
+.product-card .price{color:#ff6f61;font-weight:700}
+.product-card button{background:#ff6f61;border-radius:6px;padding:10px 12px;border:none;color:#fff;cursor:pointer}
+.product-card button:hover{opacity:0.95}
+
+/* Responsive adjustments */
+@media (max-width:640px){
+  .page-hero h1{font-size:22px}
+  .product-card img{height:160px}
+}
